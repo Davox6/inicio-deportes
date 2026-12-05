@@ -1,0 +1,3190 @@
+{
+ "version": 1,
+ "generado": "2026-12-05T16:33:23Z",
+ "guia": "dobleM 05/12/2026 16:47",
+ "partidos": [
+  {
+   "id": "fd558507",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T14:00:00Z",
+   "estado": "FINALIZADO",
+   "marcador": [
+    2,
+    0
+   ],
+   "local": {
+    "nombre": "Monza",
+    "escudo": "https://crests.football-data.org/5911.png",
+    "escudo_id": "club:ac-monza"
+   },
+   "visitante": {
+    "nombre": "Como 1907",
+    "escudo": "https://crests.football-data.org/7397.png",
+    "escudo_id": "club:como-1907"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401874975"
+   }
+  },
+  {
+   "id": "fd565875",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-05T14:30:00Z",
+   "estado": "FINALIZADO",
+   "marcador": [
+    1,
+    2
+   ],
+   "local": {
+    "nombre": "Union Berlin",
+    "escudo": "https://crests.football-data.org/28.png",
+    "escudo_id": "club:union-berlin"
+   },
+   "visitante": {
+    "nombre": "HSV",
+    "escudo": "https://crests.football-data.org/7.png",
+    "escudo_id": "club:hamburger-sv"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd565877",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-05T14:30:00Z",
+   "estado": "FINALIZADO",
+   "marcador": [
+    3,
+    1
+   ],
+   "local": {
+    "nombre": "Leverkusen",
+    "escudo": "https://crests.football-data.org/3.png",
+    "escudo_id": "club:bayer-leverkusen"
+   },
+   "visitante": {
+    "nombre": "M'gladbach",
+    "escudo": "https://crests.football-data.org/18.png",
+    "escudo_id": "club:borussia-monchengladbach"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884716"
+   }
+  },
+  {
+   "id": "fd565879",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-05T14:30:00Z",
+   "estado": "FINALIZADO",
+   "marcador": [
+    1,
+    3
+   ],
+   "local": {
+    "nombre": "RB Leipzig",
+    "escudo": "https://crests.football-data.org/721.png",
+    "escudo_id": "club:rb-leipzig"
+   },
+   "visitante": {
+    "nombre": "Mainz",
+    "escudo": "https://crests.football-data.org/15.png",
+    "escudo_id": "club:mainz-05"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884717"
+   }
+  },
+  {
+   "id": "fd565881",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-05T14:30:00Z",
+   "estado": "FINALIZADO",
+   "marcador": [
+    1,
+    1
+   ],
+   "local": {
+    "nombre": "Freiburg",
+    "escudo": "https://crests.football-data.org/17.png",
+    "escudo_id": "club:sc-freiburg"
+   },
+   "visitante": {
+    "nombre": "Hoffenheim",
+    "escudo": "https://crests.football-data.org/2.png",
+    "escudo_id": "club:tsg-hoffenheim"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884715"
+   }
+  },
+  {
+   "id": "fd565883",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-05T14:30:00Z",
+   "estado": "FINALIZADO",
+   "marcador": [
+    2,
+    0
+   ],
+   "local": {
+    "nombre": "Augsburg",
+    "escudo": "https://crests.football-data.org/16.png",
+    "escudo_id": "club:fc-augsburg"
+   },
+   "visitante": {
+    "nombre": "1. FC Köln",
+    "escudo": "https://crests.football-data.org/1.png",
+    "escudo_id": "club:1-fc-koln"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884713"
+   }
+  },
+  {
+   "id": "fd560673",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T15:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Man United",
+    "escudo": "https://crests.football-data.org/66.png",
+    "escudo_id": "club:manchester-united"
+   },
+   "visitante": {
+    "nombre": "Coventry City",
+    "escudo": "https://crests.football-data.org/1076.png",
+    "escudo_id": "club:coventry-city"
+   },
+   "canales": [],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd560674",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T15:00:00Z",
+   "estado": "EN_JUEGO",
+   "marcador": [
+    1,
+    1
+   ],
+   "local": {
+    "nombre": "Leeds United",
+    "escudo": "https://crests.football-data.org/341.png",
+    "escudo_id": "club:leeds-united"
+   },
+   "visitante": {
+    "nombre": "Ipswich Town",
+    "escudo": "https://crests.football-data.org/349.png",
+    "escudo_id": "club:ipswich-town"
+   },
+   "canales": [],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879211"
+   }
+  },
+  {
+   "id": "fd560678",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T15:00:00Z",
+   "estado": "EN_JUEGO",
+   "marcador": [
+    0,
+    2
+   ],
+   "local": {
+    "nombre": "Bournemouth",
+    "escudo": "https://crests.football-data.org/bournemouth.png",
+    "escudo_id": "club:afc-bournemouth"
+   },
+   "visitante": {
+    "nombre": "Hull City",
+    "escudo": "https://crests.football-data.org/322.png",
+    "escudo_id": "club:hull-city"
+   },
+   "canales": [],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879216"
+   }
+  },
+  {
+   "id": "fd560679",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T15:00:00Z",
+   "estado": "EN_JUEGO",
+   "marcador": [
+    0,
+    3
+   ],
+   "local": {
+    "nombre": "Aston Villa",
+    "escudo": "https://crests.football-data.org/58.png",
+    "escudo_id": "club:aston-villa"
+   },
+   "visitante": {
+    "nombre": "Crystal Palace",
+    "escudo": "https://crests.football-data.org/354.png",
+    "escudo_id": "club:crystal-palace"
+   },
+   "canales": [],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879215"
+   }
+  },
+  {
+   "id": "fd564777",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-05T15:15:00Z",
+   "estado": "EN_JUEGO",
+   "marcador": [
+    2,
+    0
+   ],
+   "local": {
+    "nombre": "Rayo Vallecano",
+    "escudo": "https://crests.football-data.org/87.png",
+    "escudo_id": "club:rayo-vallecano"
+   },
+   "visitante": {
+    "nombre": "Levante",
+    "escudo": "https://crests.football-data.org/88.png",
+    "escudo_id": "club:levante-ud"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882779"
+   }
+  },
+  {
+   "id": "fd559606",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-05T16:15:00Z",
+   "estado": "EN_JUEGO",
+   "marcador": [
+    0,
+    1
+   ],
+   "local": {
+    "nombre": "Lille",
+    "escudo": "https://crests.football-data.org/521.png",
+    "escudo_id": "club:losc-lille"
+   },
+   "visitante": {
+    "nombre": "Auxerre",
+    "escudo": "https://crests.football-data.org/519.png",
+    "escudo_id": "club:aj-auxerre"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876384"
+   }
+  },
+  {
+   "id": "fd558501",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T17:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Frosinone",
+    "escudo": "https://crests.football-data.org/470.png",
+    "escudo_id": "club:frosinone-calcio"
+   },
+   "visitante": {
+    "nombre": "Inter",
+    "escudo": "https://crests.football-data.org/108.png",
+    "escudo_id": "club:inter-milan"
+   },
+   "canales": [
+    "Movistar Plus HD",
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401875023"
+   }
+  },
+  {
+   "id": "fd564776",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-05T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Villarreal",
+    "escudo": "https://crests.football-data.org/94.png",
+    "escudo_id": "club:villarreal-cf"
+   },
+   "visitante": {
+    "nombre": "Real Sociedad",
+    "escudo": "https://crests.football-data.org/92.png",
+    "escudo_id": "club:real-sociedad"
+   },
+   "canales": [
+    "M+ LaLiga 2 HD",
+    "M+ LaLiga 2 HDR"
+   ],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882777"
+   }
+  },
+  {
+   "id": "g2026-12-05-andorra-real-oviedo",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-05T17:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Andorra",
+    "escudo": null,
+    "escudo_id": "club:fc-andorra"
+   },
+   "visitante": {
+    "nombre": "Real Oviedo",
+    "escudo": null,
+    "escudo_id": "club:real-oviedo"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401882294"
+   }
+  },
+  {
+   "id": "fd560680",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Nottingham",
+    "escudo": "https://crests.football-data.org/351.png",
+    "escudo_id": "club:nottingham-forest"
+   },
+   "visitante": {
+    "nombre": "Brighton Hove",
+    "escudo": "https://crests.football-data.org/397.png",
+    "escudo_id": "club:brighton-and-hove-albion"
+   },
+   "canales": [
+    "DAZN 1 HD"
+   ],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401878747"
+   }
+  },
+  {
+   "id": "fd565878",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-05T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Frankfurt",
+    "escudo": "https://crests.football-data.org/19.png",
+    "escudo_id": "club:eintracht-frankfurt"
+   },
+   "visitante": {
+    "nombre": "Bremen",
+    "escudo": "https://crests.football-data.org/12.png",
+    "escudo_id": "club:werder-bremen"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884714"
+   }
+  },
+  {
+   "id": "fd558508",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Napoli",
+    "escudo": "https://crests.football-data.org/113.png",
+    "escudo_id": "club:napoli"
+   },
+   "visitante": {
+    "nombre": "Lecce",
+    "escudo": "https://crests.football-data.org/5890.png",
+    "escudo_id": "club:lecce"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401874788"
+   }
+  },
+  {
+   "id": "fd559604",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-05T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Monaco",
+    "escudo": "https://crests.football-data.org/548.png",
+    "escudo_id": "club:as-monaco"
+   },
+   "visitante": {
+    "nombre": "Angers SCO",
+    "escudo": "https://crests.football-data.org/532.png",
+    "escudo_id": "club:angers-sco"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876382"
+   }
+  },
+  {
+   "id": "fd559605",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-05T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "RC Lens",
+    "escudo": "https://crests.football-data.org/546.png",
+    "escudo_id": "club:rc-lens"
+   },
+   "visitante": {
+    "nombre": "Le Havre",
+    "escudo": "https://crests.football-data.org/533.png",
+    "escudo_id": "club:le-havre-ac"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876385"
+   }
+  },
+  {
+   "id": "fd559610",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-05T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Strasbourg",
+    "escudo": "https://crests.football-data.org/576.png",
+    "escudo_id": "club:rc-strasbourg-alsace"
+   },
+   "visitante": {
+    "nombre": "Lorient",
+    "escudo": "https://crests.football-data.org/525.png",
+    "escudo_id": "club:fc-lorient"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876379"
+   }
+  },
+  {
+   "id": "fd559611",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-05T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Paris FC",
+    "escudo": "https://crests.football-data.org/1045.png",
+    "escudo_id": "club:paris-fc"
+   },
+   "visitante": {
+    "nombre": "Le Mans",
+    "escudo": "https://crests.football-data.org/535.png",
+    "escudo_id": "club:le-mans-fc"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876381"
+   }
+  },
+  {
+   "id": "fd564773",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-05T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Barcelona",
+    "escudo": "https://crests.football-data.org/81.png",
+    "escudo_id": "club:fc-barcelona"
+   },
+   "visitante": {
+    "nombre": "Celta",
+    "escudo": "https://crests.football-data.org/558.png",
+    "escudo_id": "club:celta-vigo"
+   },
+   "canales": [
+    "Movistar Plus HD",
+    "M+ LaLiga HD",
+    "M+ LaLiga HDR"
+   ],
+   "prioridad": 3,
+   "destacado": true,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882783"
+   }
+  },
+  {
+   "id": "g2026-12-05-tenerife-eldense",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-05T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Tenerife",
+    "escudo": null,
+    "escudo_id": "club:cd-tenerife"
+   },
+   "visitante": {
+    "nombre": "Eldense",
+    "escudo": null,
+    "escudo_id": "club:cd-eldense"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401883095"
+   }
+  },
+  {
+   "id": "fd560677",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-05T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Brentford",
+    "escudo": "https://crests.football-data.org/402.png",
+    "escudo_id": "club:brentford"
+   },
+   "visitante": {
+    "nombre": "Man City",
+    "escudo": "https://crests.football-data.org/65.png",
+    "escudo_id": "club:manchester-city"
+   },
+   "canales": [
+    "DAZN 1 HD"
+   ],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879214"
+   }
+  },
+  {
+   "id": "fd558499",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T11:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Genoa",
+    "escudo": "https://crests.football-data.org/107.png",
+    "escudo_id": "club:genoa"
+   },
+   "visitante": {
+    "nombre": "Torino",
+    "escudo": "https://crests.football-data.org/586.png",
+    "escudo_id": "club:torino"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401875017"
+   }
+  },
+  {
+   "id": "fd564768",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-06T13:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Osasuna",
+    "escudo": "https://crests.football-data.org/79.png",
+    "escudo_id": "club:osasuna"
+   },
+   "visitante": {
+    "nombre": "Elche",
+    "escudo": "https://crests.football-data.org/285.png",
+    "escudo_id": "club:elche-cf"
+   },
+   "canales": [
+    "M+ LaLiga 2 HD",
+    "M+ LaLiga 2 HDR"
+   ],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882781"
+   }
+  },
+  {
+   "id": "g2026-12-06-celta-b-mallorca",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-06T13:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Celta B",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "visitante": {
+    "nombre": "Mallorca",
+    "escudo": null,
+    "escudo_id": "club:rcd-mallorca"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401883302"
+   }
+  },
+  {
+   "id": "fd560675",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T14:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Newcastle",
+    "escudo": "https://crests.football-data.org/67.png",
+    "escudo_id": "club:newcastle-united"
+   },
+   "visitante": {
+    "nombre": "Sunderland",
+    "escudo": "https://crests.football-data.org/71.png",
+    "escudo_id": "club:sunderland"
+   },
+   "canales": [
+    "DAZN 2 HD"
+   ],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401878748"
+   }
+  },
+  {
+   "id": "fd560681",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T14:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Everton",
+    "escudo": "https://crests.football-data.org/62.png",
+    "escudo_id": "club:everton"
+   },
+   "visitante": {
+    "nombre": "Fulham",
+    "escudo": "https://crests.football-data.org/63.png",
+    "escudo_id": "club:fulham"
+   },
+   "canales": [
+    "DAZN 1 HD"
+   ],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879212"
+   }
+  },
+  {
+   "id": "fd558504",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T14:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Lazio",
+    "escudo": "https://crests.football-data.org/110.png",
+    "escudo_id": "club:lazio"
+   },
+   "visitante": {
+    "nombre": "Atalanta",
+    "escudo": "https://crests.football-data.org/102.png",
+    "escudo_id": "club:atalanta"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401875029"
+   }
+  },
+  {
+   "id": "fd559603",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-06T14:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Troyes",
+    "escudo": "https://crests.football-data.org/531.png",
+    "escudo_id": "club:troyes"
+   },
+   "visitante": {
+    "nombre": "Olympique Lyon",
+    "escudo": "https://crests.football-data.org/523.png",
+    "escudo_id": "club:olympique-lyonnais"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876377"
+   }
+  },
+  {
+   "id": "fd565876",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-06T14:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Schalke",
+    "escudo": "https://crests.football-data.org/6.png",
+    "escudo_id": "club:schalke-04"
+   },
+   "visitante": {
+    "nombre": "Dortmund",
+    "escudo": "https://crests.football-data.org/4.png",
+    "escudo_id": "club:borussia-dortmund"
+   },
+   "canales": [
+    "M+ Vamos 2"
+   ],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884711"
+   }
+  },
+  {
+   "id": "fd564775",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-06T15:15:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Athletic",
+    "escudo": "https://crests.football-data.org/77.png",
+    "escudo_id": "club:athletic-club-bilbao"
+   },
+   "visitante": {
+    "nombre": "Real Madrid",
+    "escudo": "https://crests.football-data.org/86.png",
+    "escudo_id": "club:real-madrid"
+   },
+   "canales": [
+    "M+ LaLiga HD",
+    "M+ LaLiga 3 HD",
+    "M+ LaLiga HDR"
+   ],
+   "prioridad": 3,
+   "destacado": true,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882785"
+   }
+  },
+  {
+   "id": "g2026-12-06-castellon-almeria",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-06T15:15:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Castellón",
+    "escudo": null,
+    "escudo_id": "club:cd-castellon"
+   },
+   "visitante": {
+    "nombre": "Almería",
+    "escudo": null,
+    "escudo_id": "club:ud-almeria"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401883099"
+   }
+  },
+  {
+   "id": "fd559608",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-06T16:15:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Stade Rennais",
+    "escudo": "https://crests.football-data.org/529.png",
+    "escudo_id": "club:stade-rennais"
+   },
+   "visitante": {
+    "nombre": "Brest",
+    "escudo": "https://crests.football-data.org/512.png",
+    "escudo_id": "club:stade-brestois-29"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876380"
+   }
+  },
+  {
+   "id": "fd560672",
+   "competicion": "Premier League",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T16:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Tottenham",
+    "escudo": "https://crests.football-data.org/73.png",
+    "escudo_id": "club:tottenham-hotspur"
+   },
+   "visitante": {
+    "nombre": "Arsenal",
+    "escudo": "https://crests.football-data.org/57.png",
+    "escudo_id": "club:arsenal"
+   },
+   "canales": [
+    "DAZN 1 HD"
+   ],
+   "prioridad": 10,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "eng.1",
+    "id": "401879209"
+   }
+  },
+  {
+   "id": "fd565880",
+   "competicion": "Bundesliga",
+   "ronda": "Jornada 12",
+   "inicio": "2026-12-06T16:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Elversberg",
+    "escudo": "https://crests.football-data.org/719.png",
+    "escudo_id": "club:sv-elversberg"
+   },
+   "visitante": {
+    "nombre": "Stuttgart",
+    "escudo": "https://crests.football-data.org/10.png",
+    "escudo_id": "club:vfb-stuttgart"
+   },
+   "canales": [],
+   "prioridad": 12,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ger.1",
+    "id": "401884710"
+   }
+  },
+  {
+   "id": "fd558500",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T17:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Juventus",
+    "escudo": "https://crests.football-data.org/109.png",
+    "escudo_id": "club:juventus"
+   },
+   "visitante": {
+    "nombre": "Udinese",
+    "escudo": "https://crests.football-data.org/115.png",
+    "escudo_id": "club:udinese"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401875006"
+   }
+  },
+  {
+   "id": "fd564774",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-06T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Getafe",
+    "escudo": "https://crests.football-data.org/82.png",
+    "escudo_id": "club:getafe-cf"
+   },
+   "visitante": {
+    "nombre": "Valencia",
+    "escudo": "https://crests.football-data.org/95.png",
+    "escudo_id": "club:valencia-cf"
+   },
+   "canales": [
+    "M+ LaLiga 2 HD",
+    "M+ LaLiga 2 HDR"
+   ],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882782"
+   }
+  },
+  {
+   "id": "g2026-12-06-real-sporting-granada",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-06T17:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Real Sporting",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "visitante": {
+    "nombre": "Granada",
+    "escudo": null,
+    "escudo_id": "club:granada"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401882290"
+   }
+  },
+  {
+   "id": "g2026-12-06-ceuta-albacete-bp",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-06T17:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Ceuta",
+    "escudo": null,
+    "escudo_id": "club:ceuta"
+   },
+   "visitante": {
+    "nombre": "Albacete BP",
+    "escudo": null,
+    "escudo_id": "club:albacete-balompie"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion 2"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401882292"
+   }
+  },
+  {
+   "id": "fd558505",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-06T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Milan",
+    "escudo": "https://crests.football-data.org/98.png",
+    "escudo_id": "club:ac-milan"
+   },
+   "visitante": {
+    "nombre": "Parma",
+    "escudo": "https://crests.football-data.org/112.png",
+    "escudo_id": "club:parma"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "ita.1",
+    "id": "401874995"
+   }
+  },
+  {
+   "id": "fd559607",
+   "competicion": "Ligue 1",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-06T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Marseille",
+    "escudo": "https://crests.football-data.org/516.png",
+    "escudo_id": "club:olympique-de-marseille-om"
+   },
+   "visitante": {
+    "nombre": "Nice",
+    "escudo": "https://crests.football-data.org/522.png",
+    "escudo_id": "club:ogc-nice"
+   },
+   "canales": [],
+   "prioridad": 13,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "fra.1",
+    "id": "401876383"
+   }
+  },
+  {
+   "id": "fd564771",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-06T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Atlético",
+    "escudo": "https://crests.football-data.org/78.png",
+    "escudo_id": "club:atletico-madrid"
+   },
+   "visitante": {
+    "nombre": "Real Betis",
+    "escudo": "https://crests.football-data.org/90.png",
+    "escudo_id": "club:real-betis-balompie"
+   },
+   "canales": [
+    "M+ LaLiga HD",
+    "M+ LaLiga 3 HD",
+    "M+ LaLiga HDR"
+   ],
+   "prioridad": 3,
+   "destacado": true,
+   "espanol": true,
+   "espn": {
+    "liga": "esp.1",
+    "id": "401882784"
+   }
+  },
+  {
+   "id": "g2026-12-06-girona-real-valladolid",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-06T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Girona",
+    "escudo": null,
+    "escudo_id": "club:girona-fc"
+   },
+   "visitante": {
+    "nombre": "Real Valladolid",
+    "escudo": null,
+    "escudo_id": "club:real-valladolid"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD",
+    "LaLiga TV Hypermotion 2"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "esp.2",
+    "id": "401883097"
+   }
+  },
+  {
+   "id": "g2026-12-06-river-plate-independiente",
+   "competicion": "Liga Argentina",
+   "ronda": "Semifinales",
+   "inicio": "2026-12-06T22:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "River Plate",
+    "escudo": null,
+    "escudo_id": "club:river-plate"
+   },
+   "visitante": {
+    "nombre": "Independiente",
+    "escudo": null,
+    "escudo_id": "club:independiente"
+   },
+   "canales": [
+    "M+ Vamos HD",
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 17,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "arg.1",
+    "id": "401937453"
+   }
+  },
+  {
+   "id": "g2026-12-07-rosario-central-boca-juniors",
+   "competicion": "Liga Argentina",
+   "ronda": "Semifinales",
+   "inicio": "2026-12-07T01:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Rosario Central",
+    "escudo": null,
+    "escudo_id": "club:rosario-central"
+   },
+   "visitante": {
+    "nombre": "Boca Juniors",
+    "escudo": null,
+    "escudo_id": "club:boca-juniors"
+   },
+   "canales": [
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 17,
+   "destacado": false,
+   "espanol": false,
+   "espn": {
+    "liga": "arg.1",
+    "id": "401937487"
+   }
+  },
+  {
+   "id": "g2026-12-07-burgos-cadiz",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-07T15:15:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Burgos",
+    "escudo": null,
+    "escudo_id": "club:burgos-cf"
+   },
+   "visitante": {
+    "nombre": "Cádiz",
+    "escudo": null,
+    "escudo_id": "club:cadiz-cf"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-07-cordoba-las-palmas",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 17",
+   "inicio": "2026-12-07T17:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Córdoba",
+    "escudo": null,
+    "escudo_id": "club:cordoba"
+   },
+   "visitante": {
+    "nombre": "Las Palmas",
+    "escudo": null,
+    "escudo_id": "club:las-palmas"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD",
+    "LaLiga TV Hypermotion 2"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd558506",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-07T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Venezia FC",
+    "escudo": "https://crests.football-data.org/454.png",
+    "escudo_id": "club:venezia-fc"
+   },
+   "visitante": {
+    "nombre": "Sassuolo",
+    "escudo": "https://crests.football-data.org/471.png",
+    "escudo_id": "club:sassuolo"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd558503",
+   "competicion": "Serie A",
+   "ronda": "Jornada 14",
+   "inicio": "2026-12-07T19:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Fiorentina",
+    "escudo": "https://crests.football-data.org/99.png",
+    "escudo_id": "club:fiorentina"
+   },
+   "visitante": {
+    "nombre": "Cagliari",
+    "escudo": "https://crests.football-data.org/104.png",
+    "escudo_id": "club:cagliari"
+   },
+   "canales": [],
+   "prioridad": 11,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd564769",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-07T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Sevilla",
+    "escudo": "https://crests.football-data.org/559.png",
+    "escudo_id": "club:sevilla-fc"
+   },
+   "visitante": {
+    "nombre": "Málaga",
+    "escudo": "https://crests.football-data.org/84.png",
+    "escudo_id": "club:malaga-cf"
+   },
+   "canales": [
+    "M+ LaLiga HD",
+    "M+ LaLiga 2 HD",
+    "M+ LaLiga HDR"
+   ],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-08-athletic-alaves",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-08T11:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Athletic",
+    "escudo": "https://crests.football-data.org/77.png",
+    "escudo_id": "club:athletic-club-bilbao"
+   },
+   "visitante": {
+    "nombre": "Alavés",
+    "escudo": "https://crests.football-data.org/263.png",
+    "escudo_id": "club:deportivo-alaves"
+   },
+   "canales": [
+    "DAZN 1 HD",
+    "M+ Vamos 2"
+   ],
+   "prioridad": 9,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-08-badalona-women-valencia",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-08T12:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Badalona Women",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "visitante": {
+    "nombre": "Valencia",
+    "escudo": "https://crests.football-data.org/95.png",
+    "escudo_id": "club:valencia-cf"
+   },
+   "canales": [
+    "DAZN 2 HD"
+   ],
+   "prioridad": 9,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-08-atletico-madrid-costa-adeje-tenerife",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-08T15:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Atlético",
+    "escudo": "https://crests.football-data.org/78.png",
+    "escudo_id": "club:atletico-madrid"
+   },
+   "visitante": {
+    "nombre": "Costa Adeje Tenerife",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "canales": [
+    "M+ Vamos HD",
+    "DAZN 1 HD"
+   ],
+   "prioridad": 9,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-08-barcelona-espanyol",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-08T17:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Barcelona",
+    "escudo": "https://crests.football-data.org/81.png",
+    "escudo_id": "club:fc-barcelona"
+   },
+   "visitante": {
+    "nombre": "Espanyol",
+    "escudo": "https://crests.football-data.org/80.png",
+    "escudo_id": "club:rcd-espanyol-barcelona"
+   },
+   "canales": [
+    "DAZN 2 HD"
+   ],
+   "prioridad": 9,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd575413",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T17:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Villarreal",
+    "escudo": "https://crests.football-data.org/94.png",
+    "escudo_id": "club:villarreal-cf"
+   },
+   "visitante": {
+    "nombre": "Sabah FK",
+    "escudo": "https://crests.football-data.org/10233.png",
+    "escudo_id": "club:sabah-fk"
+   },
+   "canales": [
+    "M+ Liga de Campeones 2 HD"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd575414",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T17:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Viking",
+    "escudo": "https://crests.football-data.org/5720.png",
+    "escudo_id": "club:viking-fk"
+   },
+   "visitante": {
+    "nombre": "Feyenoord",
+    "escudo": "https://crests.football-data.org/675.png",
+    "escudo_id": "club:feyenoord"
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-08-real-madrid-madrid-cff",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-08T18:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Real Madrid",
+    "escudo": "https://crests.football-data.org/86.png",
+    "escudo_id": "club:real-madrid"
+   },
+   "visitante": {
+    "nombre": "Madrid CFF",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "canales": [
+    "M+ Vamos HD",
+    "DAZN 1 HD"
+   ],
+   "prioridad": 9,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd575415",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Barcelona",
+    "escudo": "https://crests.football-data.org/81.png",
+    "escudo_id": "club:fc-barcelona"
+   },
+   "visitante": {
+    "nombre": "Man City",
+    "escudo": "https://crests.football-data.org/65.png",
+    "escudo_id": "club:manchester-city"
+   },
+   "canales": [
+    "Movistar Plus HD",
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 1,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd575416",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Aston Villa",
+    "escudo": "https://crests.football-data.org/58.png",
+    "escudo_id": "club:aston-villa"
+   },
+   "visitante": {
+    "nombre": "PSG",
+    "escudo": "https://crests.football-data.org/524.png",
+    "escudo_id": "club:paris-saint-germain-psg"
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575417",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Bayern",
+    "escudo": "https://crests.football-data.org/5.png",
+    "escudo_id": "club:bayern-munich"
+   },
+   "visitante": {
+    "nombre": "Slavia Praha",
+    "escudo": "https://crests.football-data.org/930.png",
+    "escudo_id": "club:slavia-praha"
+   },
+   "canales": [
+    "M+ Liga de Campeones 6"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575418",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Napoli",
+    "escudo": "https://crests.football-data.org/113.png",
+    "escudo_id": "club:napoli"
+   },
+   "visitante": {
+    "nombre": "Club Brugge",
+    "escudo": "https://crests.football-data.org/851.png",
+    "escudo_id": "club:club-brugge"
+   },
+   "canales": [],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575419",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Roma",
+    "escudo": "https://crests.football-data.org/100.png",
+    "escudo_id": "club:roma"
+   },
+   "visitante": {
+    "nombre": "Sporting CP",
+    "escudo": "https://crests.football-data.org/498.png",
+    "escudo_id": "club:sporting-cp"
+   },
+   "canales": [
+    "M+ Liga de Campeones 7"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575420",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Man United",
+    "escudo": "https://crests.football-data.org/66.png",
+    "escudo_id": "club:manchester-united"
+   },
+   "visitante": {
+    "nombre": "RB Leipzig",
+    "escudo": "https://crests.football-data.org/721.png",
+    "escudo_id": "club:rb-leipzig"
+   },
+   "canales": [
+    "M+ Liga de Campeones 5"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575421",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "PAE AEK",
+    "escudo": "https://crests.football-data.org/1899.png",
+    "escudo_id": "club:aek-athens"
+   },
+   "visitante": {
+    "nombre": "Galatasaray",
+    "escudo": "https://crests.football-data.org/610.png",
+    "escudo_id": "club:galatasaray"
+   },
+   "canales": [
+    "M+ Liga de Campeones 9"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "multi-champions-2026-12-08t20-00-00z",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-08T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "multi": "Multi Champions (08/12/26)",
+   "local": {
+    "nombre": "Multi Champions (08/12/26)",
+    "escudo": null
+   },
+   "visitante": {
+    "nombre": "",
+    "escudo": null
+   },
+   "canales": [
+    "M+ Liga de Campeones 4"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-09-deportivo-coruna-real-sociedad",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-09T17:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Deportivo",
+    "escudo": "https://crests.football-data.org/560.png",
+    "escudo_id": "club:deportivo-la-coruna"
+   },
+   "visitante": {
+    "nombre": "Real Sociedad",
+    "escudo": "https://crests.football-data.org/92.png",
+    "escudo_id": "club:real-sociedad"
+   },
+   "canales": [
+    "DAZN 1 HD"
+   ],
+   "prioridad": 9,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd575422",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T17:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Real Betis",
+    "escudo": "https://crests.football-data.org/90.png",
+    "escudo_id": "club:real-betis-balompie"
+   },
+   "visitante": {
+    "nombre": "Como 1907",
+    "escudo": "https://crests.football-data.org/7397.png",
+    "escudo_id": "club:como-1907"
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd575423",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T17:45:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Sl. Bratislava",
+    "escudo": "https://crests.football-data.org/7509.png",
+    "escudo_id": "club:sk-slovan-bratislava"
+   },
+   "visitante": {
+    "nombre": "Shaktar",
+    "escudo": "https://crests.football-data.org/1887.png",
+    "escudo_id": "club:shakhtar-donetsk"
+   },
+   "canales": [
+    "M+ Liga de Campeones 5"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-09-eibar-logrono-united",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-09T18:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Eibar",
+    "escudo": null,
+    "escudo_id": "club:sd-eibar"
+   },
+   "visitante": {
+    "nombre": "Logroño United",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "canales": [
+    "M+ Vamos 3"
+   ],
+   "prioridad": 9,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd564698",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 8",
+   "inicio": "2026-12-09T19:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": [
+    0,
+    0
+   ],
+   "local": {
+    "nombre": "Rayo Vallecano",
+    "escudo": "https://crests.football-data.org/87.png",
+    "escudo_id": "club:rayo-vallecano"
+   },
+   "visitante": {
+    "nombre": "Athletic",
+    "escudo": "https://crests.football-data.org/77.png",
+    "escudo_id": "club:athletic-club-bilbao"
+   },
+   "canales": [
+    "DAZN LaLiga HD"
+   ],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-09-sevilla-granada",
+   "competicion": "Liga F",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-09T19:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Sevilla",
+    "escudo": "https://crests.football-data.org/559.png",
+    "escudo_id": "club:sevilla-fc"
+   },
+   "visitante": {
+    "nombre": "Granada",
+    "escudo": null,
+    "escudo_id": "club:granada"
+   },
+   "canales": [
+    "DAZN 1 HD"
+   ],
+   "prioridad": 9,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd575280",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Arsenal",
+    "escudo": "https://crests.football-data.org/57.png",
+    "escudo_id": "club:arsenal"
+   },
+   "visitante": {
+    "nombre": "Real Madrid",
+    "escudo": "https://crests.football-data.org/86.png",
+    "escudo_id": "club:real-madrid"
+   },
+   "canales": [
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 1,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd575286",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Dortmund",
+    "escudo": "https://crests.football-data.org/4.png",
+    "escudo_id": "club:borussia-dortmund"
+   },
+   "visitante": {
+    "nombre": "Inter",
+    "escudo": "https://crests.football-data.org/108.png",
+    "escudo_id": "club:inter-milan"
+   },
+   "canales": [
+    "M+ Liga de Campeones 6"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575290",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "PSV",
+    "escudo": "https://crests.football-data.org/674.png",
+    "escudo_id": "club:psv-eindhoven"
+   },
+   "visitante": {
+    "nombre": "Atlético",
+    "escudo": "https://crests.football-data.org/78.png",
+    "escudo_id": "club:atletico-madrid"
+   },
+   "canales": [
+    "M+ Liga de Campeones 2 HD"
+   ],
+   "prioridad": 1,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd575295",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Liverpool",
+    "escudo": "https://crests.football-data.org/64.png",
+    "escudo_id": "club:liverpool-fc"
+   },
+   "visitante": {
+    "nombre": "Porto",
+    "escudo": "https://crests.football-data.org/503.png",
+    "escudo_id": "club:fc-porto"
+   },
+   "canales": [
+    "M+ Liga de Campeones 5"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575315",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "RC Lens",
+    "escudo": "https://crests.football-data.org/546.png",
+    "escudo_id": "club:rc-lens"
+   },
+   "visitante": {
+    "nombre": "Bodø/Glimt",
+    "escudo": "https://crests.football-data.org/5721.png",
+    "escudo_id": "club:fk-bodo-glimt"
+   },
+   "canales": [
+    "M+ Liga de Campeones 8"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575317",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "LASK",
+    "escudo": "https://crests.football-data.org/2016.png",
+    "escudo_id": "club:lask"
+   },
+   "visitante": {
+    "nombre": "Fenerbahçe",
+    "escudo": "https://crests.football-data.org/613.png",
+    "escudo_id": "club:fenerbahce"
+   },
+   "canales": [
+    "M+ Liga de Campeones 9"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd575322",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Stuttgart",
+    "escudo": "https://crests.football-data.org/10.png",
+    "escudo_id": "club:vfb-stuttgart"
+   },
+   "visitante": {
+    "nombre": "Lille",
+    "escudo": "https://crests.football-data.org/521.png",
+    "escudo_id": "club:losc-lille"
+   },
+   "canales": [
+    "M+ Liga de Campeones 7"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "multi-champions-2026-12-09t20-00-00z",
+   "competicion": "Champions",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "multi": "Multi Champions (09/12/26)",
+   "local": {
+    "nombre": "Multi Champions (09/12/26)",
+    "escudo": null
+   },
+   "visitante": {
+    "nombre": "",
+    "escudo": null
+   },
+   "canales": [
+    "M+ Liga de Campeones 4"
+   ],
+   "prioridad": 1,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-09-granada-tenerife",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Granada",
+    "escudo": null,
+    "escudo_id": "club:granada"
+   },
+   "visitante": {
+    "nombre": "Tenerife",
+    "escudo": null,
+    "escudo_id": "club:cd-tenerife"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-09-castellon-eibar",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Castellón",
+    "escudo": null,
+    "escudo_id": "club:cd-castellon"
+   },
+   "visitante": {
+    "nombre": "Eibar",
+    "escudo": null,
+    "escudo_id": "club:sd-eibar"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion 2"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-09-andorra-mallorca",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 13",
+   "inicio": "2026-12-09T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Andorra",
+    "escudo": null,
+    "escudo_id": "club:fc-andorra"
+   },
+   "visitante": {
+    "nombre": "Mallorca",
+    "escudo": null,
+    "escudo_id": "club:rcd-mallorca"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion 3"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-kairat-almaty-csu-craiova",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T15:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Kairat Almaty",
+    "escudo": null,
+    "escudo_id": "club:kairat-almaty"
+   },
+   "visitante": {
+    "nombre": "Universitatea Craiova",
+    "escudo": null,
+    "escudo_id": "club:csu-craiova"
+   },
+   "canales": [
+    "M+ Liga de Campeones 2 HD"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-olympique-marsella-celta-vigo",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Marseille",
+    "escudo": "https://crests.football-data.org/516.png",
+    "escudo_id": "club:olympique-de-marseille-om"
+   },
+   "visitante": {
+    "nombre": "Celta",
+    "escudo": "https://crests.football-data.org/558.png",
+    "escudo_id": "club:celta-vigo"
+   },
+   "canales": [
+    "Movistar Plus HD",
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-10-anderlecht-hoffenheim",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Anderlecht",
+    "escudo": null,
+    "escudo_id": "club:rsc-anderlecht"
+   },
+   "visitante": {
+    "nombre": "Hoffenheim",
+    "escudo": "https://crests.football-data.org/2.png",
+    "escudo_id": "club:tsg-hoffenheim"
+   },
+   "canales": [
+    "M+ Liga de Campeones 4"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-az-alkmaar-sturm-graz",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "AZ Alkmaar",
+    "escudo": null,
+    "escudo_id": "club:az-alkmaar"
+   },
+   "visitante": {
+    "nombre": "Sturm Graz",
+    "escudo": null,
+    "escudo_id": "club:sk-sturm-graz"
+   },
+   "canales": [
+    "M+ Liga de Campeones 5"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-rennes-dinamo-zagreb",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Rennes",
+    "escudo": null,
+    "escudo_id": "club:stade-rennais"
+   },
+   "visitante": {
+    "nombre": "Dinamo Zagreb",
+    "escudo": null,
+    "escudo_id": "club:gnk-dinamo-zagreb"
+   },
+   "canales": [
+    "M+ Liga de Campeones 6"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-jagiellonia-bialystok-crystal-palace",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Jagiellonia Bialystok",
+    "escudo": null,
+    "escudo_id": "club:jagiellonia-bialystok"
+   },
+   "visitante": {
+    "nombre": "Crystal Palace",
+    "escudo": "https://crests.football-data.org/354.png",
+    "escudo_id": "club:crystal-palace"
+   },
+   "canales": [
+    "M+ Liga de Campeones 7"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-omonia-nicosia-celtic",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Omonia Nicosia",
+    "escudo": null,
+    "escudo_id": "club:ac-omonia-nicosia"
+   },
+   "visitante": {
+    "nombre": "Celtic",
+    "escudo": null,
+    "escudo_id": "club:celtic"
+   },
+   "canales": [
+    "M+ Liga de Campeones 8"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-hapoel-beer-sheva-juventus",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Hapoel Beer Sheva",
+    "escudo": null,
+    "escudo_id": "club:hapoel-beer-sheva"
+   },
+   "visitante": {
+    "nombre": "Juventus",
+    "escudo": "https://crests.football-data.org/109.png",
+    "escudo_id": "club:juventus"
+   },
+   "canales": [
+    "M+ Liga de Campeones 9"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-celje-olympiacos",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Celje",
+    "escudo": null,
+    "escudo_id": "club:nk-celje"
+   },
+   "visitante": {
+    "nombre": "Olympiacos",
+    "escudo": null,
+    "escudo_id": "club:olympiacos"
+   },
+   "canales": [
+    "M+ Liga de Campeones 10"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-ararat-armenia-nec",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Ararat Armenia",
+    "escudo": null,
+    "escudo_id": "club:fc-ararat-armenia"
+   },
+   "visitante": {
+    "nombre": "NEC",
+    "escudo": null,
+    "escudo_id": "club:nec-nijmegen"
+   },
+   "canales": [
+    "M+ Liga de Campeones 13"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "multi-europa-league-2026-12-10t17-45-00z",
+   "competicion": "Europa League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "multi": "Multi Europa League + Conference (18:45)",
+   "local": {
+    "nombre": "Multi Europa League + Conference (18:45)",
+    "escudo": null
+   },
+   "visitante": {
+    "nombre": "",
+    "escudo": null
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-getafe-inter-descaldes",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Getafe",
+    "escudo": "https://crests.football-data.org/82.png",
+    "escudo_id": "club:getafe-cf"
+   },
+   "visitante": {
+    "nombre": "Inter Club D'Escaldes",
+    "escudo": null,
+    "escudo_id": "club:inter-club-descaldes"
+   },
+   "canales": [
+    "M+ Liga de Campeones 2 HD"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-10-copenhague-lugano",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Copenhague",
+    "escudo": null,
+    "escudo_id": "club:fc-copenhagen"
+   },
+   "visitante": {
+    "nombre": "Lugano",
+    "escudo": null,
+    "escudo_id": "club:fc-lugano"
+   },
+   "canales": [
+    "M+ Liga de Campeones 11"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "multi-conference-league-2026-12-10t17-45-00z",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T17:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "multi": "Multi Europa League + Conference (18:45)",
+   "local": {
+    "nombre": "Multi Europa League + Conference (18:45)",
+    "escudo": null
+   },
+   "visitante": {
+    "nombre": "",
+    "escudo": null
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-real-sociedad-torreense",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Real Sociedad",
+    "escudo": "https://crests.football-data.org/92.png",
+    "escudo_id": "club:real-sociedad"
+   },
+   "visitante": {
+    "nombre": "Torreense",
+    "escudo": null,
+    "escudo_id": "club:scu-torreense"
+   },
+   "canales": [
+    "M+ Liga de Campeones HD"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "g2026-12-10-ac-milan-sunderland",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Milan",
+    "escudo": "https://crests.football-data.org/98.png",
+    "escudo_id": "club:ac-milan"
+   },
+   "visitante": {
+    "nombre": "Sunderland",
+    "escudo": "https://crests.football-data.org/71.png",
+    "escudo_id": "club:sunderland"
+   },
+   "canales": [
+    "M+ Liga de Campeones 2 HD"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-bayer-leverkusen-besiktas",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Leverkusen",
+    "escudo": "https://crests.football-data.org/3.png",
+    "escudo_id": "club:bayer-leverkusen"
+   },
+   "visitante": {
+    "nombre": "Besiktas",
+    "escudo": null,
+    "escudo_id": "club:besiktas"
+   },
+   "canales": [
+    "M+ Liga de Campeones 4"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-olympique-lyonnais-union-saint-gilloise",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Olympique Lyon",
+    "escudo": "https://crests.football-data.org/523.png",
+    "escudo_id": "club:olympique-lyonnais"
+   },
+   "visitante": {
+    "nombre": "Union Saint-Gilloise",
+    "escudo": null,
+    "escudo_id": "club:union-saint-gilloise"
+   },
+   "canales": [
+    "M+ Liga de Campeones 5"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-red-bull-salzburg-sparta-praga",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Salzburgo",
+    "escudo": null,
+    "escudo_id": "club:red-bull-salzburg"
+   },
+   "visitante": {
+    "nombre": "Sparta Praga",
+    "escudo": null,
+    "escudo_id": "club:sparta-praha"
+   },
+   "canales": [
+    "M+ Liga de Campeones 6"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-levski-sofia-lillestrom",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Levski Sofía",
+    "escudo": null,
+    "escudo_id": "club:levski-sofia"
+   },
+   "visitante": {
+    "nombre": "Lillestrom",
+    "escudo": null,
+    "escudo_id": "club:lillestrom-sk"
+   },
+   "canales": [
+    "M+ Liga de Campeones 7"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-benfica-ofi-creta",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Benfica",
+    "escudo": null,
+    "escudo_id": "club:sl-benfica"
+   },
+   "visitante": {
+    "nombre": "OFI Creta",
+    "escudo": null,
+    "escudo_id": "club:ofi-crete"
+   },
+   "canales": [
+    "M+ Liga de Campeones 8"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-bournemouth-viktoria-plzen",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Bournemouth",
+    "escudo": "https://crests.football-data.org/bournemouth.png",
+    "escudo_id": "club:afc-bournemouth"
+   },
+   "visitante": {
+    "nombre": "Viktoria Plzen",
+    "escudo": null,
+    "escudo_id": "club:viktoria-plzen"
+   },
+   "canales": [
+    "M+ Liga de Campeones 9"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-lech-poznan-ferencvaros",
+   "competicion": "Europa League",
+   "ronda": "Jornada 6",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Lech Poznan",
+    "escudo": null,
+    "escudo_id": "club:lech-poznan"
+   },
+   "visitante": {
+    "nombre": "Ferencváros",
+    "escudo": null,
+    "escudo_id": "club:ferencvaros-tc"
+   },
+   "canales": [
+    "M+ Liga de Campeones 12"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "multi-europa-league-2026-12-10t20-00-00z",
+   "competicion": "Europa League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "multi": "Multi Europa League + Conference (21:00)",
+   "local": {
+    "nombre": "Multi Europa League + Conference (21:00)",
+    "escudo": null
+   },
+   "visitante": {
+    "nombre": "",
+    "escudo": null
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 2,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-brighton-hove-albion-monaco",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Brighton Hove",
+    "escudo": "https://crests.football-data.org/397.png",
+    "escudo_id": "club:brighton-and-hove-albion"
+   },
+   "visitante": {
+    "nombre": "Monaco",
+    "escudo": "https://crests.football-data.org/548.png",
+    "escudo_id": "club:as-monaco"
+   },
+   "canales": [
+    "M+ Liga de Campeones 10"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-sint-truidense-vv-ajax",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Sint-Truidense VV",
+    "escudo": null,
+    "escudo_id": null
+   },
+   "visitante": {
+    "nombre": "AFC Ajax",
+    "escudo": null,
+    "escudo_id": "club:ajax"
+   },
+   "canales": [
+    "M+ Liga de Campeones 11"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-10-hnk-hajduk-split-nordsjaelland",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "HNK Hajduk Split",
+    "escudo": null,
+    "escudo_id": "club:hnk-hajduk-split"
+   },
+   "visitante": {
+    "nombre": "Nordsjaelland",
+    "escudo": null,
+    "escudo_id": "club:fc-nordsjaelland"
+   },
+   "canales": [
+    "M+ Liga de Campeones 13"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "multi-conference-league-2026-12-10t20-00-00z",
+   "competicion": "Conference League",
+   "ronda": "Jornada 5",
+   "inicio": "2026-12-10T20:00:00Z",
+   "estado": null,
+   "marcador": null,
+   "multi": "Multi Europa League + Conference (21:00)",
+   "local": {
+    "nombre": "Multi Europa League + Conference (21:00)",
+    "escudo": null
+   },
+   "visitante": {
+    "nombre": "",
+    "escudo": null
+   },
+   "canales": [
+    "M+ Liga de Campeones 3 HD"
+   ],
+   "prioridad": 7,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-11-al-kholood-al-hilal",
+   "competicion": "Liga Saudí",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-11T14:45:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Al Kholood",
+    "escudo": null,
+    "escudo_id": "club:al-kholood"
+   },
+   "visitante": {
+    "nombre": "Al Hilal",
+    "escudo": null,
+    "escudo_id": "club:al-hilal"
+   },
+   "canales": [
+    "M+ Liga de Campeones HD",
+    "M+ Vamos 2"
+   ],
+   "prioridad": 18,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-11-al-ittihad-al-ahli",
+   "competicion": "Liga Saudí",
+   "ronda": "Jornada 15",
+   "inicio": "2026-12-11T17:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Al Ittihad",
+    "escudo": null,
+    "escudo_id": "club:al-ittihad"
+   },
+   "visitante": {
+    "nombre": "Al Ahli",
+    "escudo": null,
+    "escudo_id": "club:al-ahli"
+   },
+   "canales": [
+    "M+ Liga de Campeones HD",
+    "M+ Vamos 2"
+   ],
+   "prioridad": 18,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "g2026-12-11-almeria-albacete-bp",
+   "competicion": "Hypermotion",
+   "ronda": "Jornada 18",
+   "inicio": "2026-12-11T19:30:00Z",
+   "estado": null,
+   "marcador": null,
+   "local": {
+    "nombre": "Almería",
+    "escudo": null,
+    "escudo_id": "club:ud-almeria"
+   },
+   "visitante": {
+    "nombre": "Albacete BP",
+    "escudo": null,
+    "escudo_id": "club:albacete-balompie"
+   },
+   "canales": [
+    "LaLiga TV Hypermotion HD",
+    "LaLiga TV Hypermotion 2"
+   ],
+   "prioridad": 8,
+   "destacado": false,
+   "espanol": false
+  },
+  {
+   "id": "fd564783",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-11T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Elche",
+    "escudo": "https://crests.football-data.org/285.png",
+    "escudo_id": "club:elche-cf"
+   },
+   "visitante": {
+    "nombre": "Sevilla",
+    "escudo": "https://crests.football-data.org/559.png",
+    "escudo_id": "club:sevilla-fc"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd564782",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-12T13:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Levante",
+    "escudo": "https://crests.football-data.org/88.png",
+    "escudo_id": "club:levante-ud"
+   },
+   "visitante": {
+    "nombre": "Alavés",
+    "escudo": "https://crests.football-data.org/263.png",
+    "escudo_id": "club:deportivo-alaves"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd564784",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-12T15:15:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Villarreal",
+    "escudo": "https://crests.football-data.org/94.png",
+    "escudo_id": "club:villarreal-cf"
+   },
+   "visitante": {
+    "nombre": "Rayo Vallecano",
+    "escudo": "https://crests.football-data.org/87.png",
+    "escudo_id": "club:rayo-vallecano"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd564779",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-12T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Málaga",
+    "escudo": "https://crests.football-data.org/84.png",
+    "escudo_id": "club:malaga-cf"
+   },
+   "visitante": {
+    "nombre": "Barcelona",
+    "escudo": "https://crests.football-data.org/81.png",
+    "escudo_id": "club:fc-barcelona"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd564785",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-12T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Real Betis",
+    "escudo": "https://crests.football-data.org/90.png",
+    "escudo_id": "club:real-betis-balompie"
+   },
+   "visitante": {
+    "nombre": "Racing",
+    "escudo": "https://crests.football-data.org/5335.png",
+    "escudo_id": "club:racing-santander"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd564787",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-13T13:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Atlético",
+    "escudo": "https://crests.football-data.org/78.png",
+    "escudo_id": "club:atletico-madrid"
+   },
+   "visitante": {
+    "nombre": "Valencia",
+    "escudo": "https://crests.football-data.org/95.png",
+    "escudo_id": "club:valencia-cf"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd564781",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-13T15:15:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Deportivo",
+    "escudo": "https://crests.football-data.org/560.png",
+    "escudo_id": "club:deportivo-la-coruna"
+   },
+   "visitante": {
+    "nombre": "Athletic",
+    "escudo": "https://crests.football-data.org/77.png",
+    "escudo_id": "club:athletic-club-bilbao"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd564786",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-13T17:30:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Real Sociedad",
+    "escudo": "https://crests.football-data.org/92.png",
+    "escudo_id": "club:real-sociedad"
+   },
+   "visitante": {
+    "nombre": "Getafe",
+    "escudo": "https://crests.football-data.org/82.png",
+    "escudo_id": "club:getafe-cf"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  },
+  {
+   "id": "fd564780",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-13T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Real Madrid",
+    "escudo": "https://crests.football-data.org/86.png",
+    "escudo_id": "club:real-madrid"
+   },
+   "visitante": {
+    "nombre": "Osasuna",
+    "escudo": "https://crests.football-data.org/79.png",
+    "escudo_id": "club:osasuna"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": true,
+   "espanol": true
+  },
+  {
+   "id": "fd564778",
+   "competicion": "LaLiga",
+   "ronda": "Jornada 16",
+   "inicio": "2026-12-14T20:00:00Z",
+   "estado": "PROGRAMADO",
+   "marcador": null,
+   "local": {
+    "nombre": "Espanyol",
+    "escudo": "https://crests.football-data.org/80.png",
+    "escudo_id": "club:rcd-espanyol-barcelona"
+   },
+   "visitante": {
+    "nombre": "Celta",
+    "escudo": "https://crests.football-data.org/558.png",
+    "escudo_id": "club:celta-vigo"
+   },
+   "canales": [],
+   "prioridad": 3,
+   "destacado": false,
+   "espanol": true
+  }
+ ]
+}
